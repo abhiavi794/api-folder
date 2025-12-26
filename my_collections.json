@@ -1,0 +1,32 @@
+[
+  {
+    "childCollections": [],
+    "description": "",
+    "id": "083c0e70-c081-4b59-92bf-34bfa733cf70",
+    "name": "ecommerce",
+    "parentCollection": "",
+    "projectId": "",
+    "requests": [],
+    "tenantId": "",
+    "authDTO": {
+      "typeDTO": "NONE"
+    },
+    "workspaceId": "",
+    "createdDate": "2025-12-19T11:43:19.937Z"
+  },
+  {
+    "name": "authintication",
+    "parentCollection": "083c0e70-c081-4b59-92bf-34bfa733cf70",
+    "authDTO": {
+      "typeDTO": "PARENT"
+    },
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": null,
+    "createdDate": "2025-12-19T11:43:23.944Z",
+    "id": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "childCollections": [],
+    "variables": [],
+    "modifiedDate": "2025-12-19T11:43:44.522Z"
+  }
+]

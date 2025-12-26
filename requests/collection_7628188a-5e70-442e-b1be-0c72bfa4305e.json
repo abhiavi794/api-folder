@@ -1,0 +1,574 @@
+[
+  {
+    "id": "f8f0ac72-361b-4597-9817-20f25a334e65",
+    "executionDate": "",
+    "collectionId": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "collectionName": "authintication",
+    "name": "Get users details",
+    "description": "",
+    "requestMethodDTO": {
+      "type": "GET"
+    },
+    "url": "http://localhost:4000/api/v1/me",
+    "queryParams": [],
+    "pathVariables": [],
+    "headers": [
+      {
+        "selected": true,
+        "key": "user-agent",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "Keyrunner"
+        },
+        "dynamicValueDTO": {}
+      },
+      {
+        "selected": true,
+        "key": "cache-control",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "No-Cache"
+        },
+        "dynamicValueDTO": {}
+      },
+      {
+        "selected": true,
+        "key": "Accept-Encoding",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "gzip, deflate, br"
+        },
+        "dynamicValueDTO": {}
+      },
+      {
+        "selected": true,
+        "key": "Connection",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "keep-alive"
+        },
+        "dynamicValueDTO": {}
+      },
+      {
+        "selected": true,
+        "key": "accept",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "*/*"
+        },
+        "dynamicValueDTO": {}
+      }
+    ],
+    "bodyDTO": {
+      "Content-Type": "None",
+      "raw": {
+        "value": ""
+      },
+      "binary": ""
+    },
+    "expectedResponseDTO": {
+      "body": "{}",
+      "Content-Type": "application/json",
+      "statusCode": 0,
+      "pathsToIgnore": [],
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/json"
+        }
+      ]
+    },
+    "actualResponseDTO": {
+      "body": "{}",
+      "statusCode": 0,
+      "headers": {}
+    },
+    "authDTO": {
+      "typeDTO": "NONE",
+      "valueDTO": []
+    },
+    "tests": [
+      {
+        "test": "",
+        "action": "",
+        "value": "",
+        "result": ""
+      }
+    ],
+    "preScripts": "",
+    "postScripts": "",
+    "useCertBasedAuth": false,
+    "requestTimeout": "30",
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": null
+  },
+  {
+    "id": "9e7d0fc5-d559-4ce0-b15f-b3fbaaeb08f8",
+    "executionDate": "",
+    "collectionId": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "name": "logout",
+    "description": "",
+    "requestMethodDTO": {
+      "type": "GET"
+    },
+    "url": "http://localhost:4000/api/v1/logout",
+    "queryParams": [],
+    "pathVariables": [],
+    "headers": [
+      {
+        "selected": true,
+        "key": "user-agent",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "Keyrunner"
+        }
+      },
+      {
+        "selected": true,
+        "key": "cache-control",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "No-Cache"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Accept-Encoding",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "gzip, deflate, br"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Connection",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "keep-alive"
+        }
+      },
+      {
+        "selected": true,
+        "key": "accept",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "*/*"
+        }
+      }
+    ],
+    "bodyDTO": {
+      "Content-Type": "None",
+      "raw": {
+        "value": "{}"
+      },
+      "binary": ""
+    },
+    "expectedResponseDTO": {
+      "body": "{}",
+      "Content-Type": "application/json",
+      "statusCode": 0,
+      "pathsToIgnore": [],
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/json"
+        }
+      ]
+    },
+    "actualResponseDTO": {
+      "body": "{}",
+      "statusCode": 0,
+      "headers": {}
+    },
+    "authDTO": {
+      "typeDTO": "PARENT"
+    },
+    "tests": [
+      {
+        "test": "",
+        "action": "",
+        "value": "",
+        "result": ""
+      }
+    ],
+    "preScripts": "",
+    "postScripts": "",
+    "useCertBasedAuth": false,
+    "requestTimeout": "30",
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": ""
+  },
+  {
+    "id": "c39ea73b-53a5-48a7-a975-b3958a7c65e8",
+    "executionDate": "",
+    "collectionId": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "name": "login",
+    "description": "",
+    "requestMethodDTO": {
+      "type": "POST"
+    },
+    "url": "http://localhost:4000/api/v1/login",
+    "queryParams": [],
+    "pathVariables": [],
+    "headers": [
+      {
+        "selected": true,
+        "key": "user-agent",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "Keyrunner"
+        }
+      },
+      {
+        "selected": true,
+        "key": "cache-control",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "No-Cache"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Accept-Encoding",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "gzip, deflate, br"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Connection",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "keep-alive"
+        }
+      },
+      {
+        "selected": true,
+        "key": "accept",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "*/*"
+        }
+      },
+      {
+        "key": "Content-Type",
+        "type": {
+          "type": "RAW"
+        },
+        "selected": true,
+        "rawDTO": {
+          "value": "application/json"
+        }
+      }
+    ],
+    "bodyDTO": {
+      "Content-Type": "application/json",
+      "raw": {
+        "value": "{\"name\": \"abhi\", \"email\": \"abhiadmin@gmail.com\", \"password\": \"password\"}"
+      },
+      "binary": ""
+    },
+    "expectedResponseDTO": {
+      "body": "{}",
+      "Content-Type": "application/json",
+      "statusCode": 0,
+      "pathsToIgnore": [],
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/json"
+        }
+      ]
+    },
+    "actualResponseDTO": {
+      "body": "{}",
+      "statusCode": 0,
+      "headers": {}
+    },
+    "authDTO": {
+      "typeDTO": "PARENT"
+    },
+    "tests": [
+      {
+        "test": "",
+        "action": "",
+        "value": "",
+        "result": ""
+      }
+    ],
+    "preScripts": "",
+    "postScripts": "",
+    "useCertBasedAuth": false,
+    "requestTimeout": "30",
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": ""
+  },
+  {
+    "id": "78d6a8dd-16c8-41ab-8abf-388cd488ca32",
+    "executionDate": "",
+    "collectionId": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "name": "update password",
+    "description": "",
+    "requestMethodDTO": {
+      "type": "PUT"
+    },
+    "url": "http://localhost:4000/api/v1//password/update",
+    "queryParams": [],
+    "pathVariables": [],
+    "headers": [
+      {
+        "selected": true,
+        "key": "user-agent",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "Keyrunner"
+        }
+      },
+      {
+        "selected": true,
+        "key": "cache-control",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "No-Cache"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Accept-Encoding",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "gzip, deflate, br"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Connection",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "keep-alive"
+        }
+      },
+      {
+        "selected": true,
+        "key": "accept",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "*/*"
+        }
+      },
+      {
+        "key": "Content-Type",
+        "type": {
+          "type": "RAW"
+        },
+        "selected": true,
+        "rawDTO": {
+          "value": "application/json"
+        }
+      }
+    ],
+    "bodyDTO": {
+      "Content-Type": "application/json",
+      "raw": {
+        "value": "{\n  \"oldPassword\":\"password\",\n  \"newPassword\":\"000000000\",\n  \"confirmPassword\":\"000000000\"\n}"
+      },
+      "binary": ""
+    },
+    "expectedResponseDTO": {
+      "body": "{}",
+      "Content-Type": "application/json",
+      "statusCode": 0,
+      "pathsToIgnore": [],
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/json"
+        }
+      ]
+    },
+    "actualResponseDTO": {
+      "body": "{}",
+      "statusCode": 0,
+      "headers": {}
+    },
+    "authDTO": {
+      "typeDTO": "PARENT"
+    },
+    "tests": [
+      {
+        "test": "",
+        "action": "",
+        "value": "",
+        "result": ""
+      }
+    ],
+    "preScripts": "",
+    "postScripts": "",
+    "useCertBasedAuth": false,
+    "requestTimeout": "30",
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": ""
+  },
+  {
+    "id": "b3eba778-ccdd-4f23-ae6b-e6a7725bfff9",
+    "executionDate": "",
+    "collectionId": "7628188a-5e70-442e-b1be-0c72bfa4305e",
+    "name": "Update Profile",
+    "description": "",
+    "requestMethodDTO": {
+      "type": "PUT"
+    },
+    "url": "http://localhost:4000/api/v1/me/update",
+    "queryParams": [],
+    "pathVariables": [],
+    "headers": [
+      {
+        "selected": true,
+        "key": "user-agent",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "Keyrunner"
+        }
+      },
+      {
+        "selected": true,
+        "key": "cache-control",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "No-Cache"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Accept-Encoding",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "gzip, deflate, br"
+        }
+      },
+      {
+        "selected": true,
+        "key": "Connection",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "keep-alive"
+        }
+      },
+      {
+        "selected": true,
+        "key": "accept",
+        "type": {
+          "type": "RAW"
+        },
+        "rawDTO": {
+          "value": "*/*"
+        }
+      },
+      {
+        "key": "Content-Type",
+        "type": {
+          "type": "RAW"
+        },
+        "selected": true,
+        "rawDTO": {
+          "value": "application/json"
+        }
+      }
+    ],
+    "bodyDTO": {
+      "Content-Type": "application/json",
+      "raw": {
+        "value": "{ \"email\":\"abhi@gmail.com\",\n\"name\":\"abhi\"\n\n}"
+      },
+      "binary": ""
+    },
+    "expectedResponseDTO": {
+      "body": "{}",
+      "Content-Type": "application/json",
+      "statusCode": 0,
+      "pathsToIgnore": [],
+      "headers": [
+        {
+          "key": "content-type",
+          "value": "application/json"
+        }
+      ]
+    },
+    "actualResponseDTO": {
+      "body": "{}",
+      "statusCode": 0,
+      "headers": {}
+    },
+    "authDTO": {
+      "typeDTO": "PARENT"
+    },
+    "tests": [
+      {
+        "test": "",
+        "action": "",
+        "value": "",
+        "result": ""
+      }
+    ],
+    "preScripts": "",
+    "postScripts": "",
+    "useCertBasedAuth": false,
+    "requestTimeout": "30",
+    "tenantId": "",
+    "projectId": "",
+    "workspaceId": ""
+  }
+]
